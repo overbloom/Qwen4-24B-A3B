@@ -1,0 +1,17 @@
+Qwen4-24B-A3B — unofficial, experimental GGUF derivative
+Copyright 2026 Qwen4-24B-A3B contributors
+
+This repository documents and links to an unofficial pruned GGUF derivative
+of Qwen/Qwen4-35B-A3B (Apache-2.0), built from the quantized source
+ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (IQ3_XXS).
+
+Base model: Qwen/Qwen4-35B-A3B — Qwen team, Alibaba Group (Apache-2.0).
+Quantized source weights: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF — ISTA-DASLab.
+Pruning, requantization, shard packaging and local evaluation: repository uploader.
+
+Not affiliated with, endorsed by, or released by the Qwen team / Alibaba.
+
+Model weights and full model card:
+https://huggingface.co/overbloom/Qwen4-24B-A3B-GGUF
+
+License: Apache-2.0 (see LICENSE).
